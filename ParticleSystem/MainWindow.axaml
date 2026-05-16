@@ -6,5 +6,6 @@
         Background="Black"
         WindowStartupLocation="CenterScreen">
     <Canvas x:Name="Canvas" ClipToBounds="True"
-            PointerMoved="Canvas_PointerMoved"/>
+            PointerMoved="Canvas_PointerMoved"
+            PointerPressed="Canvas_PointerPressed"/>
 </Window>
