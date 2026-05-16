@@ -30,7 +30,7 @@ namespace ParticleSystem
                 ColorFrom = Colors.Gold,
                 ColorTo = Color.FromArgb(0, 255, 0, 0),
                 ParticlesPerTick = 10,
-                MousePositionX = 400,
+                MousePositionX = 450,
                 MousePositionY = 300,
                 CircularRadius = 100,
                 RotationSpeed = 2
@@ -40,13 +40,13 @@ namespace ParticleSystem
 
             point1 = new GravityPoint
             {
-                X = 500,
+                X = 550,
                 Y = 300
             };
 
             point2 = new GravityPoint
             {
-                X = 300,
+                X = 350,
                 Y = 300
             };
 
@@ -55,9 +55,9 @@ namespace ParticleSystem
 
             teleport = new TeleportPoint
             {
-                X = 200,
+                X = 250,
                 Y = 200,
-                TargetX = 600,
+                TargetX = 650,
                 TargetY = 400
             };
 
@@ -118,6 +118,42 @@ namespace ParticleSystem
                 teleport.TargetX = (float)pos.X;
                 teleport.TargetY = (float)pos.Y;
             }
+        }
+
+        private void tbGraviton1_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (point1 != null && sender is Slider slider)
+                point1.Power = (int)slider.Value;
+        }
+
+        private void tbGraviton2_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (point2 != null && sender is Slider slider)
+                point2.Power = (int)slider.Value;
+        }
+
+        private void tbSpreading_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (emitter != null && sender is Slider slider)
+                emitter.Spreading = (int)slider.Value;
+        }
+
+        private void tbRadius_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (emitter != null && sender is Slider slider)
+                emitter.CircularRadius = (float)slider.Value;
+        }
+
+        private void tbRotationSpeed_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (emitter != null && sender is Slider slider)
+                emitter.RotationSpeed = (float)slider.Value;
+        }
+
+        private void tbParticlesPerTick_ValueChanged(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+        {
+            if (emitter != null && sender is Slider slider)
+                emitter.ParticlesPerTick = (int)slider.Value;
         }
     }
 }
