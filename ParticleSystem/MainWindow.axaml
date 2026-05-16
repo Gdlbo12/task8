@@ -2,74 +2,9 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         x:Class="ParticleSystem.MainWindow"
         Title="Particle System"
-        Width="900" Height="700"
+        Width="800" Height="600"
         Background="Black"
         WindowStartupLocation="CenterScreen">
-
-    <Grid>
-        <Grid.RowDefinitions>
-            <RowDefinition Height="*"/>
-            <RowDefinition Height="Auto"/>
-        </Grid.RowDefinitions>
-
-        <Canvas x:Name="Canvas" Grid.Row="0" ClipToBounds="True"
-                PointerMoved="Canvas_PointerMoved"
-                PointerPressed="Canvas_PointerPressed"/>
-
-        <Border Grid.Row="1" Background="#1E1E1E" Padding="10">
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="Auto"/>
-                </Grid.RowDefinitions>
-
-                <Grid Grid.Row="0">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                    </Grid.ColumnDefinitions>
-
-                    <TextBlock Grid.Column="0" Text="Расеивание:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="1" x:Name="tbSpreading" Minimum="0" Maximum="360" Value="10"
-                            ValueChanged="tbSpreading_ValueChanged" Margin="0,0,15,0"/>
-
-                    <TextBlock Grid.Column="2" Text="Левый гравитор:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="3" x:Name="tbGraviton1" Minimum="0" Maximum="300" Value="1"
-                            ValueChanged="tbGraviton1_ValueChanged" Margin="0,0,15,0"/>
-
-                    <TextBlock Grid.Column="4" Text="Правый гравитор:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="5" x:Name="tbGraviton2" Minimum="0" Maximum="300" Value="1"
-                            ValueChanged="tbGraviton2_ValueChanged"/>
-                </Grid>
-
-                <Grid Grid.Row="1" Margin="0,8,0,0">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                        <ColumnDefinition Width="Auto"/>
-                        <ColumnDefinition Width="*"/>
-                    </Grid.ColumnDefinitions>
-
-                    <TextBlock Grid.Column="0" Text="Радиус:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="1" x:Name="tbRadius" Minimum="10" Maximum="300" Value="100"
-                            ValueChanged="tbRadius_ValueChanged" Margin="0,0,15,0"/>
-
-                    <TextBlock Grid.Column="2" Text="Скорость вращения:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="3" x:Name="tbRotationSpeed" Minimum="0" Maximum="300" Value="2"
-                            ValueChanged="tbRotationSpeed_ValueChanged" Margin="0,0,15,0"/>
-
-                    <TextBlock Grid.Column="4" Text="Частиц за тик:" Foreground="White" VerticalAlignment="Center" Margin="0,0,5,0"/>
-                    <Slider Grid.Column="5" x:Name="tbParticlesPerTick" Minimum="1" Maximum="50" Value="10"
-                            ValueChanged="tbParticlesPerTick_ValueChanged"/>
-                </Grid>
-            </Grid>
-        </Border>
-    </Grid>
+    <Canvas x:Name="Canvas" ClipToBounds="True"
+            PointerMoved="Canvas_PointerMoved"/>
 </Window>
