@@ -260,7 +260,7 @@ namespace ParticleSystem
         {
             base.Render(ctx);
 
-            var orbitPen = new Pen(new SolidColorBrush(Color.FromArgb(100, 255, 255, 255)), 1, dashStyle: DashStyle.Dash);
+            var orbitPen = new Pen(new SolidColorBrush(Color.FromArgb(120, 255, 255, 255)), 1, dashStyle: DashStyle.Dash);
             ctx.DrawEllipse(null, orbitPen, new Point(MousePositionX, MousePositionY), CircularRadius, CircularRadius);
 
             var brush = new SolidColorBrush(Colors.White);
