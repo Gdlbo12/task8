@@ -144,7 +144,7 @@ namespace ParticleSystem
 
         public override void Render(DrawingContext ctx)
         {
-            var pen = new Pen(new SolidColorBrush(Colors.Red));
+            var pen = new Pen(new SolidColorBrush(Colors.Red), 2);
             ctx.DrawEllipse(null, pen, new Point(X, Y), Power, Power);
 
             var text = new FormattedText(
